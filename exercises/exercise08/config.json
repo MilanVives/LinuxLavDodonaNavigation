@@ -1,0 +1,14 @@
+{
+  "name": "From /usr/bin to /etc",
+  "programming_language": "bash",
+  "labels": [
+    "linux",
+    "bash",
+    "navigation",
+    "filesystem"
+  ],
+  "evaluation": {
+    "type": "io"
+  },
+  "access": "public"
+}

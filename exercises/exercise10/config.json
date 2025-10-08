@@ -1,0 +1,14 @@
+{
+  "name": "From /var/log back to home",
+  "programming_language": "bash",
+  "labels": [
+    "linux",
+    "bash",
+    "navigation",
+    "filesystem"
+  ],
+  "evaluation": {
+    "type": "io"
+  },
+  "access": "public"
+}

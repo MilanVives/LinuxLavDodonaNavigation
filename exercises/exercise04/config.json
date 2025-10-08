@@ -1,0 +1,14 @@
+{
+  "name": "From root to user\u2019s Pictures",
+  "programming_language": "bash",
+  "labels": [
+    "linux",
+    "bash",
+    "navigation",
+    "filesystem"
+  ],
+  "evaluation": {
+    "type": "io"
+  },
+  "access": "public"
+}

@@ -1,0 +1,23 @@
+name: Linux Navigation Exercises
+description: >
+  Ten Bash IO exercises about directory navigation on Ubuntu. For each exercise,
+  students submit a Bash script that prints (echoes) the exact command they would run.
+labels:
+  - linux
+  - bash
+  - filesystem
+  - navigation
+education_level: higher_education
+series:
+  - name: Directory navigation
+    exercises:
+      - path: exercises/exercise01
+      - path: exercises/exercise02
+      - path: exercises/exercise03
+      - path: exercises/exercise04
+      - path: exercises/exercise05
+      - path: exercises/exercise06
+      - path: exercises/exercise07
+      - path: exercises/exercise08
+      - path: exercises/exercise09
+      - path: exercises/exercise10

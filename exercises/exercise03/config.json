@@ -1,0 +1,14 @@
+{
+  "name": "From Downloads to root",
+  "programming_language": "bash",
+  "labels": [
+    "linux",
+    "bash",
+    "navigation",
+    "filesystem"
+  ],
+  "evaluation": {
+    "type": "io"
+  },
+  "access": "public"
+}
